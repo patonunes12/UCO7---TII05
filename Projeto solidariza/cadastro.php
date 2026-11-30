@@ -48,10 +48,10 @@
                         </div>
 
                         <div class="grupo-input">
-                            <label for="confirmar-senhas">Confirmar sua Senha</label>
+                            <label for="confirma-senha">Confirmar sua Senha</label>
                             <input
                                 type="password"
-                                id="confirmar-senhas"
+                                id="confirma-senha"
                                 name="confirmar_senha"
                                 placeholder="Repita a senha"
                                 minlength="6"
