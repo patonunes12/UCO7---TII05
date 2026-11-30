@@ -40,6 +40,14 @@ create table doacoes (
     foreign key (campanha_id) references campanhas(id)
 );
 
+
+INSERT INTO CAMPANHAS (titulo, descricao, status) values
+
+
+
+
+
+
 select * from usuarios;
 select * from campanhas;
 select * from doacoes;
