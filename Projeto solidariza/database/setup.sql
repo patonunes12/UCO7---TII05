@@ -1,9 +1,8 @@
+drop database solidariza;
 create database solidariza;
 use solidariza;
 
-drop database solidariza;
-
--- tabela usuários
+-- Tabela Usuários
 create table usuarios (
     id int auto_increment primary key,
     nome varchar(120) not null,
@@ -12,13 +11,13 @@ create table usuarios (
     cep char(8) not null,
     logradouro varchar(150) not null,
     bairro varchar(100) not null,
-    localidade varchar(100) not null,
-    uf varchar(2) not null,
+    cidade varchar(100) not null,
+    uf char(2) not null,
     nivel_acesso enum('doador', 'admin') default 'doador',
     data_cadastro datetime not null default current_timestamp
 );
 
--- tabela campanhas
+-- Tabela Campanhas
 create table campanhas (
     id int auto_increment primary key,
     titulo varchar(150) not null,
@@ -27,7 +26,7 @@ create table campanhas (
     data_criacao datetime not null default current_timestamp
 );
 
--- tabela doações
+-- Tabela Doações
 create table doacoes (
     id int auto_increment primary key,
     usuario_id int not null,
@@ -40,14 +39,13 @@ create table doacoes (
     foreign key (campanha_id) references campanhas(id)
 );
 
-
-INSERT INTO CAMPANHAS (titulo, descricao, status) values
-
-
-
-
-
-
 select * from usuarios;
 select * from campanhas;
 select * from doacoes;
+describe usuarios;
+
+-- Cadastrando as campanhas:
+insert into campanhas (titulo, descricao, status) values
+('Campanha do agasalho', 'Arrecadação de roupas de inverno, cobertores e calçados em bom estado para famílias em situação de vulnerabilidades.', 'ativa'),
+('Cesta básica solidária', 'Doe alimentos não perecíveis e itens de higiene para montagem de cestas destinadas a comunidade local.', 'ativa'),
+('Móveis que transformam', 'Doe móveis usados e eletrodomésticos em bom estado.', 'ativa');
