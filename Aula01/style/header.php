@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CarinhoTech | Engenharia de Animatrônicos</title>
-  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -27,3 +27,5 @@
       </div>
     <?php } ?>
   </nav>
+
+  <?php include_once 'footer.php'?>
