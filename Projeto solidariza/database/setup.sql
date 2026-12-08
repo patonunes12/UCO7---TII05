@@ -1,4 +1,4 @@
-drop database solidariza;
+
 create database solidariza;
 use solidariza;
 
@@ -16,6 +16,9 @@ create table usuarios (
     nivel_acesso enum('doador', 'admin') default 'doador',
     data_cadastro datetime not null default current_timestamp
 );
+
+
+
 
 -- Tabela Campanhas
 create table campanhas (
@@ -49,3 +52,6 @@ insert into campanhas (titulo, descricao, status) values
 ('Campanha do agasalho', 'Arrecadação de roupas de inverno, cobertores e calçados em bom estado para famílias em situação de vulnerabilidades.', 'ativa'),
 ('Cesta básica solidária', 'Doe alimentos não perecíveis e itens de higiene para montagem de cestas destinadas a comunidade local.', 'ativa'),
 ('Móveis que transformam', 'Doe móveis usados e eletrodomésticos em bom estado.', 'ativa');
+
+alter table usuarios add column cidade varchar(100);
+alter table usuarios drop column localidade;
