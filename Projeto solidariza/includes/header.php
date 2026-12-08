@@ -24,8 +24,15 @@
                 <ul class="menu-links">
                     <li><a href="index.php">Inicio </a></li>
                     <li><a href="#campanhas">Campanhas </a></li>
-                    <li><a href="login.php">Entrar </a></li>
-                    <li><a href="cadastro.php">Cadastrar </a></li>
+
+                    <php? if ($estalogado): ?>
+
+                    <li><a href="painel.php" class="link-entrar">Olá, <?php echo htmlspecialchars($primeiroNome);?></a></li>
+                    <li><a href="actions/auth_logout.php">Sair </a></li>
+                    <?php else: ?>
+                    <li><a href="login.php">Entrar</a></li>
+                    <li><a href="cadastrar.php">cadastrar </a></li>
+                    <?php endif; ?>
                 </ul>
             </nav>    
         </div>   
