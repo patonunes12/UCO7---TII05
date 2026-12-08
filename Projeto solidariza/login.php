@@ -7,7 +7,7 @@
                 <h2>Entrar no Solidariza</h2>
                 <p>Acesse sua conta para acompanhar suas doações e campanhas.</p>
             </div>
-
+ 
             <?php 
             
                 if(isset($_GET['sucesso'])) {
@@ -16,7 +16,7 @@
                     ];
                     
                     $texto = $mensagensSucesso[$_GET['sucesso']] ?? '';
-
+ 
                     if($texto) {
                         echo "<div class='alerta alerta-sucesso'>".htmlspecialchars($texto)."</div>";
                     }
@@ -24,7 +24,7 @@
             
             ?>
  
-            <form id="form-login" class="formulario" method="POST" action="actions/auth_login">
+            <form id="form-login" class="formulario" method="POST" action="actions/auth_login.php">
                 <div class="grupo-input">
                     <label for="email">E-mail</label>
                     <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
@@ -42,5 +42,6 @@
         </div>
     </section>
 </main>
-
+ 
 <?php include_once 'includes/footer.php'; ?>
+ 
