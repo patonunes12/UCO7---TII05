@@ -45,7 +45,7 @@ create table doacoes (
 select * from usuarios;
 select * from campanhas;
 select * from doacoes;
-describe usuarios;alunos
+describe usuarios;
 
 -- Cadastrando as campanhas:
 insert into campanhas (titulo, descricao, status) values
