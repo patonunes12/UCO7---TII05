@@ -21,7 +21,7 @@
             </div>
             <div style="display:flex; gap: 15px; flex-wrap: wrap; margin-top: 20px;">
                 <a href="index.php#campanhas" class="btn-sustentavel">Campanhas ativas</a>
-                <a href="action/auth_logout.php" class="link-entrar" style="padding: 12px 20px;">Sair da conta</a>
+                <a href="actions/auth_logout.php" class="link-entrar" style="padding: 12px 20px;">Sair da conta</a>
             </div>            
         </section>
     </main>

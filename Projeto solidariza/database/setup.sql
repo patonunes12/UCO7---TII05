@@ -51,7 +51,20 @@ describe usuarios;
 insert into campanhas (titulo, descricao, status) values
 ('Campanha do agasalho', 'Arrecadação de roupas de inverno, cobertores e calçados em bom estado para famílias em situação de vulnerabilidades.', 'ativa'),
 ('Cesta básica solidária', 'Doe alimentos não perecíveis e itens de higiene para montagem de cestas destinadas a comunidade local.', 'ativa'),
-('Móveis que transformam', 'Doe móveis usados e eletrodomésticos em bom estado.', 'ativa');
+('Móveis que transformam', 'Doe móveis usados e eletrodomésticos em bom estado', 'ativa'),
+('Campanha teste', 'teste de campanha', 'encerrada');
+
+
 
 alter table usuarios add column cidade varchar(100);
 alter table usuarios drop column localidade;
+
+select id, titulo, descricao, status
+from campanhas
+where status = 'ativa'
+order by id desc;
+
+update `solidariza`.`usuarios` set `nivel_acesso` = 'admin' where(`id` = '1');
+update campanhas set status = 'encerrada' where id = 4;
+
+
